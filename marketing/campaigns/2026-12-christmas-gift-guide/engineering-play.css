@@ -1,0 +1,244 @@
+/* Shared by the engineering-play ads (feed portrait, square, story).
+   Christmas version of "FST26 | 16 Engineering disguised as play".
+   Positions are for the 1080 x 1350 frame; square and story override
+   them in their own files. */
+
+.canvas.rep {
+  /* Gift boxes: all three are --box-h tall. --vis is how much of each
+     shows above the navy bar; the rest runs down behind it, so the
+     staircase stays while the boxes are the same size. */
+  --box-h: 330px;
+  --bar-h: 128px;
+  position: relative;
+  background: var(--cs-white);
+  color: var(--cs-navy);
+  font-family: var(--cs-font);
+  overflow: hidden;
+  --body-ink: #4a5270;
+}
+
+.rep .photo {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+  object-position: 50% 55%;
+}
+
+.pill {
+  position: absolute;
+  top: 52px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 26px 15px;
+  border-radius: 9999px;
+  background: var(--cs-navy);
+  color: var(--cs-white);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.pill.gift {
+  left: 64px;
+  padding-left: 20px;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  height: 59px;
+  box-sizing: border-box;
+}
+
+.pill.gift svg {
+  width: 26px;
+  height: 26px;
+  fill: var(--cs-yellow);
+}
+
+.pill.age {
+  right: 64px;
+}
+
+.rep h1 {
+  position: absolute;
+  left: 64px;
+  top: 516px;
+  margin: 0;
+  font-size: 82px;
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+}
+
+.rep h1 > span {
+  display: block;
+}
+
+.marker {
+  position: relative;
+  z-index: 0;
+  font-weight: 700;
+}
+
+.marker::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: -4px;
+  right: -14px;
+  top: 0.42em;
+  bottom: 0.08em;
+  background: var(--cs-yellow);
+  border-radius: 6px 10px 8px 4px;
+  transform: rotate(-1.5deg);
+}
+
+.sparkles {
+  position: absolute;
+  top: 520px;
+  right: 70px;
+  width: 150px;
+  height: auto;
+}
+
+.sparkles .s1 { fill: var(--cs-yellow); }
+.sparkles .s2 { fill: var(--cs-blue); }
+.sparkles .s3 { fill: var(--cs-orange); }
+
+.rep .lede {
+  position: absolute;
+  left: 64px;
+  top: 706px;
+  width: 720px;
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.3;
+  color: var(--body-ink);
+}
+
+/* Rising gift boxes, one per lesson level */
+.block {
+  position: absolute;
+  height: var(--box-h);
+  bottom: calc(var(--bar-h) - var(--box-h) + var(--vis));
+  width: 311px;
+  box-sizing: border-box;
+  padding: 40px 20px 0;
+  color: var(--cs-navy);
+  background: var(--fill);
+}
+
+/* Lid: a slightly wider band across the top */
+.block::before {
+  content: "";
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  top: 0;
+  height: 26px;
+  border-radius: 4px;
+  background: var(--fill);
+  box-shadow: inset 0 -5px 0 rgba(12, 20, 70, 0.12);
+}
+
+/* Ribbon down the right-hand side of the box */
+.block::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 7px;
+  width: 13px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.block > * {
+  position: relative;
+  z-index: 1;
+}
+
+.block.l1 { left: 64px;  --vis: 256px; --fill: var(--cs-green); }
+.block.l2 { left: 385px; --vis: 293px; --fill: var(--cs-yellow); }
+.block.l3 { left: 705px; --vis: 330px; --fill: var(--cs-blue); }
+
+.block .lvl {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.block h2 {
+  margin: 6px 0 0;
+  font-size: 37px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.block .what {
+  max-width: 270px;
+  margin: 10px 0 0;
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.block .note {
+  position: absolute;
+  left: 20px;
+  bottom: calc(20px + var(--box-h) - var(--vis));
+  padding: 9px 14px 10px;
+  border-radius: 9999px;
+  background: var(--cs-navy);
+  color: var(--cs-white);
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.build {
+  position: absolute;
+  z-index: 2;
+  filter: drop-shadow(0 10px 10px rgba(12, 20, 70, 0.16));
+}
+
+.build.dino { left: 172px; top: 836px; width: 190px; }
+.build.deer { left: 506px; top: 796px; width: 186px; mix-blend-mode: multiply; filter: none; }
+.build.car  { left: 812px; top: 746px; width: 172px; }
+
+.bar {
+  z-index: 3;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 128px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 64px;
+  background: var(--cs-navy);
+}
+
+.bar .wordmark {
+  height: 40px;
+}
+
+/* Ad CTA: Launch Orange, navy 600 label (white on orange fails AA) */
+.bar .cta {
+  display: inline-flex;
+  align-items: center;
+  height: 88px;
+  padding: 0 44px 2px;
+  border-radius: 12px;
+  background: var(--cs-orange);
+  color: var(--cs-navy);
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1;
+}
