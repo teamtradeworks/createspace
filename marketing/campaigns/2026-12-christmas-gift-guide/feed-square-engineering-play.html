@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!--
+  Square version of feed-portrait-engineering-play.html (Christmas
+  "Real engineering, wrapped up as play"). Same content in 1080 x 1080:
+  a shorter photo strip, slightly smaller headline, lower gift boxes.
+  Shared styles: engineering-play.css. Facts: brief.md.
+-->
+<html lang="en-ZA" data-canvas="meta-square">
+<head>
+  <meta charset="utf-8">
+  <title>Real engineering, wrapped up as play</title>
+  <link rel="stylesheet" href="../../creative/kit/brand.css">
+  <link rel="stylesheet" href="engineering-play.css">
+  <style>
+    /* 1080 x 1080: shorter photo, tighter headline stack, lower boxes */
+    .rep .photo { height: 236px; object-position: 50% 58%; }
+
+    .pill { top: 36px; }
+
+    .rep h1 { top: 272px; font-size: 76px; }
+
+    .sparkles { top: 268px; right: 64px; width: 130px; }
+
+    .rep .lede { top: 452px; width: 760px; font-size: 30px; }
+
+    .canvas.rep { --box-h: 304px; }
+    .block.l1 { --vis: 244px; }
+    .block.l2 { --vis: 274px; }
+    .block.l3 { --vis: 304px; }
+
+    .build.dino { left: 178px; top: 598px; width: 176px; }
+    .build.deer { left: 500px; top: 570px; width: 170px; }
+    .build.car  { left: 830px; top: 526px; width: 158px; }
+  </style>
+  <script src="../../creative/kit/canvas.js"></script>
+</head>
+<body>
+  <main class="canvas rep">
+    <img class="photo" src="images/kids-building-with-tablet.jpg" alt="Two children building a Makerzoid robot on the floor, following the instructions on a tablet">
+    <span class="pill gift"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3 6.4 7 .9-5.1 4.8 1.3 6.9L12 17.4l-6.2 3.4 1.3-6.9L2 9.1l7-.9z"/></svg>Christmas gift idea</span>
+    <span class="pill age">Ages 6 to 14</span>
+
+    <h1><span>Real engineering,</span><span>wrapped up as <span class="marker">play.</span></span></h1>
+
+    <svg class="sparkles" viewBox="0 0 200 160" aria-hidden="true">
+      <path class="s1" d="M120 10 C124 40 130 46 160 50 C130 54 124 60 120 90 C116 60 110 54 80 50 C110 46 116 40 120 10Z"/>
+      <path class="s2" d="M50 80 C52 96 56 100 72 102 C56 104 52 108 50 124 C48 108 44 104 28 102 C44 100 48 96 50 80Z"/>
+      <path class="s3" d="M170 110 C171 120 174 123 184 124 C174 125 171 128 170 138 C169 128 166 125 156 124 C166 123 169 120 170 110Z"/>
+    </svg>
+
+    <p class="lede">The Makerzoid Robot Master Premium comes with 47 video lessons in three levels that grow with your child, long after Christmas Day.</p>
+
+    <img class="build dino" src="images/robot-master-dinosaur-build.png" alt="">
+    <img class="build deer" src="images/robot-master-deer-build.jpg" alt="">
+    <img class="build car" src="images/robot-master-race-car-build.png" alt="">
+
+    <section class="block l1">
+      <p class="lvl">Level 1</p>
+      <h2>Structures</h2>
+      <p class="what">Frames and balance</p>
+      <span class="note">Starts simple at 6</span>
+    </section>
+
+    <section class="block l2">
+      <p class="lvl">Level 2</p>
+      <h2>Gears &amp; motion</h2>
+      <p class="what">Motors and moving parts</p>
+    </section>
+
+    <section class="block l3">
+      <p class="lvl">Level 3</p>
+      <h2>Coding</h2>
+      <p class="what">Scratch and sensors</p>
+      <span class="note">Still a challenge at 14</span>
+    </section>
+
+    <div class="bar">
+      <img class="wordmark" src="../../creative/kit/logo/logo-on-navy.png" alt="CREATESPACE">
+      <span class="cta">Shop now</span>
+    </div>
+  </main>
+</body>
+</html>

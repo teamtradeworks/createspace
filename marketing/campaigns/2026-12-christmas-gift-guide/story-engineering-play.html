@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!--
+  Story version of feed-portrait-engineering-play.html (Christmas
+  "Real engineering, wrapped up as play"), laid out for 1080 x 1920. The
+  photo runs up into the top 270px Instagram covers; the content runs down
+  to 1650px; the bottom 270px is navy bar with brand illustrations and
+  sparkles only. Shared styles: engineering-play.css. Facts: brief.md.
+-->
+<html lang="en-ZA" data-canvas="meta-story">
+<head>
+  <meta charset="utf-8">
+  <title>Real engineering, wrapped up as play</title>
+  <link rel="stylesheet" href="../../creative/kit/brand.css">
+  <link rel="stylesheet" href="engineering-play.css">
+  <style>
+  /* Story layout: content fills 0 to 1650px. The photo runs up under the
+     profile name (top 270px); only the navy bar, with brand illustrations
+     and sparkles and no text, sits in the bottom 270px Instagram covers. */
+  .rep .photo { height: 770px; object-position: 50% 50%; }
+
+  .pill { top: 300px; }
+
+  .rep h1 { top: 816px; }
+  .sparkles { top: 820px; }
+  .rep .lede { top: 1006px; }
+
+  .canvas.rep { --box-h: 320px; --bar-h: 398px; }
+  .block.l1 { --vis: 250px; }
+  .block.l2 { --vis: 285px; }
+  .block.l3 { --vis: 320px; }
+
+  .build.dino { left: 172px; top: 1146px; }
+  .build.deer { left: 512px; top: 1117px; }
+  .build.car  { left: 812px; top: 1060px; }
+
+  .bar {
+    height: 398px;
+    align-items: flex-start;
+    padding-top: 20px;
+  }
+
+  .bar .wordmark { margin-top: 24px; }
+
+  .deco { position: absolute; display: block; }
+  .deco.robot { left: 56px; bottom: -40px; width: 230px; transform: rotate(8deg); }
+  .deco.spark { left: auto; top: auto; right: 90px; bottom: 70px; width: 200px; }
+  </style>
+  <script src="../../creative/kit/canvas.js"></script>
+</head>
+<body>
+  <main class="canvas rep">
+    <img class="photo" src="images/kids-building-with-tablet.jpg" alt="Two children building a Makerzoid robot on the floor, following the instructions on a tablet">
+    <span class="pill gift"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3 6.4 7 .9-5.1 4.8 1.3 6.9L12 17.4l-6.2 3.4 1.3-6.9L2 9.1l7-.9z"/></svg>Christmas gift idea</span>
+    <span class="pill age">Ages 6 to 14</span>
+
+    <h1><span>Real engineering,</span><span>wrapped up as <span class="marker">play.</span></span></h1>
+
+    <svg class="sparkles" viewBox="0 0 200 160" aria-hidden="true">
+      <path class="s1" d="M120 10 C124 40 130 46 160 50 C130 54 124 60 120 90 C116 60 110 54 80 50 C110 46 116 40 120 10Z"/>
+      <path class="s2" d="M50 80 C52 96 56 100 72 102 C56 104 52 108 50 124 C48 108 44 104 28 102 C44 100 48 96 50 80Z"/>
+      <path class="s3" d="M170 110 C171 120 174 123 184 124 C174 125 171 128 170 138 C169 128 166 125 156 124 C166 123 169 120 170 110Z"/>
+    </svg>
+
+    <p class="lede">The Makerzoid Robot Master Premium comes with 47 video lessons in three levels that grow with your child, long after Christmas Day.</p>
+
+    <img class="build dino" src="images/robot-master-dinosaur-build.png" alt="">
+    <img class="build deer" src="images/robot-master-deer-build.jpg" alt="">
+    <img class="build car" src="images/robot-master-race-car-build.png" alt="">
+
+    <section class="block l1">
+      <p class="lvl">Level 1</p>
+      <h2>Structures</h2>
+      <p class="what">Frames and balance</p>
+      <span class="note">Starts simple at 6</span>
+    </section>
+
+    <section class="block l2">
+      <p class="lvl">Level 2</p>
+      <h2>Gears &amp; motion</h2>
+      <p class="what">Motors and moving parts</p>
+    </section>
+
+    <section class="block l3">
+      <p class="lvl">Level 3</p>
+      <h2>Coding</h2>
+      <p class="what">Scratch and sensors</p>
+      <span class="note">Still a challenge at 14</span>
+    </section>
+
+    <div class="bar">
+      <img class="wordmark" src="../../creative/kit/logo/logo-on-navy.png" alt="CREATESPACE">
+      <span class="cta">Shop now</span>
+    <img class="deco robot" src="../../creative/kit/illustrations/robot-4.svg" alt="" aria-hidden="true">
+    <svg class="deco spark sparkles" viewBox="0 0 200 160" aria-hidden="true">
+      <path class="s1" d="M120 10 C124 40 130 46 160 50 C130 54 124 60 120 90 C116 60 110 54 80 50 C110 46 116 40 120 10Z"/>
+      <path class="s2" d="M50 80 C52 96 56 100 72 102 C56 104 52 108 50 124 C48 108 44 104 28 102 C44 100 48 96 50 80Z"/>
+      <path class="s3" d="M170 110 C171 120 174 123 184 124 C174 125 171 128 170 138 C169 128 166 125 156 124 C166 123 169 120 170 110Z"/>
+    </svg>
+    </div>
+  </main>
+</body>
+</html>
