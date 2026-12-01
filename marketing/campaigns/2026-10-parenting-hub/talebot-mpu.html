@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en-ZA" data-canvas="display-mrec">
+<head>
+<meta charset="UTF-8">
+<title>CREATESPACE: Coding before reading (Parenting Hub MPU)</title>
+<link rel="stylesheet" href="../../creative/kit/brand.css">
+<script src="../../creative/kit/canvas.js"></script>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  img { display: block; }
+  ol { list-style: none; }
+
+  .canvas {
+    font-family: var(--cs-font);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+    background: var(--cs-navy);
+    color: var(--cs-white);
+  }
+
+  /* The robot in a white spotlight, bleeding off the right edge */
+  .spot {
+    position: absolute;
+    top: 26px;
+    right: -36px;
+    width: 172px;
+    height: 172px;
+    border-radius: 50%;
+    background: #eef0f6;
+    overflow: hidden;
+    box-shadow: 0 0 0 7px rgb(60 199 247 / 0.22);
+  }
+  .spot img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 50%;
+  }
+
+  /* Small confetti of brand dots, echoing the robot's buttons */
+  .dot { position: absolute; border-radius: 50%; }
+  .dot--y { width: 9px; height: 9px; background: var(--cs-yellow); top: 30px; right: 142px; }
+  .dot--g { width: 6px; height: 6px; background: var(--cs-green); top: 206px; right: 22px; }
+  .dot--p { width: 7px; height: 7px; background: var(--cs-purple); top: 18px; right: 34px; }
+
+  .logo {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    height: 13px;
+    width: auto;
+  }
+
+  .copy {
+    position: absolute;
+    left: 16px;
+    top: 44px;
+    width: 150px;
+  }
+
+  /* A Tale-Bot programme: forward, forward, turn, go */
+  .program { display: flex; gap: 4px; margin-bottom: 8px; }
+  .key {
+    display: grid;
+    place-items: center;
+    width: 19px;
+    height: 19px;
+    border-radius: 5px;
+    background: var(--cs-blue);
+    color: var(--cs-navy);
+  }
+  .key svg { width: 12px; height: 12px; }
+  .key--turn { background: var(--cs-green); }
+  .key--go {
+    width: auto;
+    padding: 0 6px 0 5px;
+    display: flex;
+    gap: 2px;
+    background: var(--cs-white);
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .key--go svg { width: 9px; height: 9px; }
+
+  h1 {
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 0.95;
+    letter-spacing: -0.035em;
+  }
+  h1 em { font-style: normal; color: var(--cs-blue); }
+
+  .sub {
+    margin-top: 8px;
+    font-size: 11.5px;
+    line-height: 1.3;
+    color: rgb(255 255 255 / 0.82);
+  }
+  .sub b { font-weight: 600; color: var(--cs-white); }
+
+  .buy {
+    position: absolute;
+    left: 16px;
+    bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    height: 32px;
+    padding: 0 12px 0 14px;
+    border-radius: 7px;
+    background: var(--cs-orange);
+    color: var(--cs-navy);
+    font-size: 13.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .cta svg { width: 13px; height: 13px; }
+  .price {
+    font-size: 11px;
+    line-height: 1.15;
+    color: rgb(255 255 255 / 0.72);
+  }
+  .price b {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--cs-white);
+  }
+</style>
+</head>
+<body>
+<main class="canvas" aria-label="CREATESPACE: MatataStudio Tale-Bot Pro, coding before reading">
+  <div class="spot"><img src="images/talebot-front-drawing.jpg" alt="Tale-Bot Pro drawing lines with two felt-tip pens"></div>
+  <span class="dot dot--y"></span><span class="dot dot--g"></span><span class="dot dot--p"></span>
+
+  <img class="logo" src="../../creative/kit/logo/logo-on-navy.png" alt="CREATESPACE">
+
+  <div class="copy">
+    <ol class="program" aria-label="A Tale-Bot programme: forward, forward, turn right, go">
+      <li class="key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></li>
+      <li class="key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></li>
+      <li class="key key--turn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14l5-5-5-5"/><path d="M20 9H10a6 6 0 0 0-6 6v4"/></svg></li>
+      <li class="key key--go"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Go</li>
+    </ol>
+    <h1>Coding before <em>reading.</em></h1>
+    <p class="sub"><b>Screen-free</b> coding robot<br>for ages 3-6.</p>
+  </div>
+
+  <div class="buy">
+    <span class="cta">Meet Tale-Bot <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    <p class="price">MatataStudio<b>Tale-Bot Pro</b></p>
+  </div>
+</main>
+</body>
+</html>

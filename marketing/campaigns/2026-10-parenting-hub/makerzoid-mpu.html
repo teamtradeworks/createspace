@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en-ZA" data-canvas="display-mrec">
+<head>
+<meta charset="UTF-8">
+<title>CREATESPACE: 600 pieces, 200 robots (Parenting Hub MPU)</title>
+<link rel="stylesheet" href="../../creative/kit/brand.css">
+<script src="../../creative/kit/canvas.js"></script>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  img { display: block; }
+  ol { list-style: none; }
+
+  .canvas {
+    font-family: var(--cs-font);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+    background: var(--cs-navy);
+    color: var(--cs-white);
+  }
+
+  /* The robot in a white spotlight, bleeding off the right edge */
+  .spot {
+    position: absolute;
+    top: 32px;
+    right: -46px;
+    width: 162px;
+    height: 162px;
+    border-radius: 50%;
+    background: #ffffff;
+    overflow: hidden;
+    box-shadow: 0 0 0 7px rgb(60 199 247 / 0.22);
+  }
+  .spot img {
+    position: absolute;
+    width: 128px;
+    left: 6px;
+    top: 18px;
+  }
+
+  /* Small confetti of brand dots, echoing the robot's buttons */
+  .dot { position: absolute; border-radius: 50%; }
+  .dot--y { width: 9px; height: 9px; background: var(--cs-yellow); top: 24px; right: 136px; }
+  .dot--g { width: 6px; height: 6px; background: var(--cs-green); top: 206px; right: 22px; }
+  .dot--p { width: 7px; height: 7px; background: var(--cs-purple); top: 18px; right: 34px; }
+
+  .logo {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    height: 13px;
+    width: auto;
+  }
+
+  .copy {
+    position: absolute;
+    left: 16px;
+    top: 50px;
+    width: 160px;
+  }
+
+  .tag {
+    display: inline-block;
+    margin-bottom: 9px;
+    padding: 3px 9px;
+    border-radius: 9999px;
+    background: var(--cs-yellow);
+    color: var(--cs-navy);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  h1 {
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 0.95;
+    letter-spacing: -0.035em;
+  }
+  h1 em { font-style: normal; color: var(--cs-green); }
+
+  .sub {
+    margin-top: 8px;
+    font-size: 11.5px;
+    line-height: 1.3;
+    color: rgb(255 255 255 / 0.82);
+  }
+  .sub b { font-weight: 600; color: var(--cs-white); }
+
+  .buy {
+    position: absolute;
+    left: 16px;
+    bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    height: 32px;
+    padding: 0 12px 0 14px;
+    border-radius: 7px;
+    background: var(--cs-orange);
+    color: var(--cs-navy);
+    font-size: 13.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .cta svg { width: 13px; height: 13px; }
+  .price {
+    font-size: 11px;
+    line-height: 1.15;
+    color: rgb(255 255 255 / 0.72);
+  }
+  .price b {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--cs-white);
+  }
+</style>
+</head>
+<body>
+<main class="canvas" aria-label="CREATESPACE: Makerzoid Robot Master Premium, 600 pieces, 200 robots">
+  <div class="spot"><img src="images/makerzoid-walking-dinosaur.jpg" alt="A walking dinosaur robot built from the Makerzoid kit"></div>
+  <span class="dot dot--y"></span><span class="dot dot--g"></span><span class="dot dot--p"></span>
+
+  <img class="logo" src="../../creative/kit/logo/logo-on-navy.png" alt="CREATESPACE">
+
+  <div class="copy">
+    <span class="tag">Ages 6-14</span>
+    <h1>600 pieces. <em>200 robots.</em></h1>
+    <p class="sub"><b>Build it, then code it</b><br>with drag-and-drop blocks.</p>
+  </div>
+
+  <div class="buy">
+    <span class="cta">See the robots <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    <p class="price">Makerzoid<b>Robot Master</b></p>
+  </div>
+</main>
+</body>
+</html>
