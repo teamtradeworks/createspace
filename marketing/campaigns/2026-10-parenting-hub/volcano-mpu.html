@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-ZA" data-canvas="display-mrec">
+<head>
+<meta charset="UTF-8">
+<title>CREATESPACE: Build it, paint it, erupt it (Parenting Hub MPU)</title>
+<link rel="stylesheet" href="../../creative/kit/brand.css">
+<script src="../../creative/kit/canvas.js"></script>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  img { display: block; }
+
+  .canvas {
+    font-family: var(--cs-font);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+    background: var(--cs-navy);
+    color: var(--cs-white);
+  }
+
+  /* The photo carries the ad: his face is the hook, so it gets half the banner */
+  .photo {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 156px;
+    background: #fff;
+    border-radius: 18px 0 0 18px;
+    overflow: hidden;
+  }
+  .photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 30%;
+  }
+
+  .logo {
+    position: absolute;
+    top: 16px;
+    left: 14px;
+    height: 12px;
+    width: auto;
+  }
+
+  .copy {
+    position: absolute;
+    left: 14px;
+    top: 48px;
+    width: 124px;
+  }
+  h1 {
+    font-size: 29px;
+    font-weight: 600;
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+  }
+  h1 em { font-style: normal; color: var(--cs-orange); }
+
+  .sub {
+    margin-top: 10px;
+    font-size: 11.5px;
+    line-height: 1.3;
+    color: rgb(255 255 255 / 0.82);
+  }
+  .sub b { font-weight: 600; color: var(--cs-white); }
+
+  .cta {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    height: 32px;
+    padding: 0 12px 0 14px;
+    border-radius: 7px;
+    background: var(--cs-orange);
+    color: var(--cs-navy);
+    font-size: 13.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .cta svg { width: 13px; height: 13px; }
+</style>
+</head>
+<body>
+<main class="canvas" aria-label="CREATESPACE: National Geographic Build Your Own Volcano kit">
+  <div class="photo"><img src="images/volcano-boy-amazed.jpg" alt="A boy clutching his head in amazement behind an erupting volcano model"></div>
+
+  <img class="logo" src="../../creative/kit/logo/logo-on-navy.png" alt="CREATESPACE">
+
+  <div class="copy">
+    <h1>Build it. Paint it. <em>Erupt it!</em></h1>
+    <p class="sub"><b>National Geographic</b> volcano kit for ages 8+.</p>
+  </div>
+
+  <span class="cta">Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</main>
+</body>
+</html>
