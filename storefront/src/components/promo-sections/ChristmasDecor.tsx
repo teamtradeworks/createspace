@@ -20,17 +20,86 @@ export function Sparkle({ className, delay }: { className: string; delay: string
   );
 }
 
-/** The "Christmas gift ideas" pill: outlined on navy, with a red sparkle. */
-export function ChristmasPill({ className = "" }: { className?: string }) {
+/**
+ * A "From Santa" gift tag above the heading: a white paper tag, tilted
+ * slightly, with a red-and-white twine looped through its punched hole, a
+ * little decorated Christmas tree, and "To: Future inventors / From: Santa".
+ */
+export function ChristmasKicker({ className = "" }: { className?: string }) {
   return (
-    <p
-      className={`inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.06] py-1.5 pl-3 pr-4 text-xs font-semibold uppercase tracking-[0.14em] text-white sm:text-sm ${className}`}
-    >
-      <svg viewBox="0 0 24 24" aria-hidden="true" className="h-4 w-4 text-cs-red">
-        <path d={SPARKLE_PATH} fill="currentColor" />
-      </svg>
-      Christmas gift ideas
-    </p>
+    <div className={`flex ${className}`}>
+      <div className="relative inline-flex -rotate-3">
+        {/* Twine through the hole, curled into a loop */}
+        <svg
+          viewBox="0 0 64 56"
+          aria-hidden="true"
+          className="pointer-events-none absolute -left-[38px] top-[calc(50%-44px)] h-14 w-16 overflow-visible"
+        >
+          <path
+            d="M60 44C50 50 34 48 30 36C26 24 36 12 46 16C55 20 52 31 43 31C36 31 34 24 38 20"
+            fill="none"
+            stroke="#ffffff"
+            strokeWidth="3"
+            strokeLinecap="round"
+          />
+          <path
+            d="M60 44C50 50 34 48 30 36C26 24 36 12 46 16C55 20 52 31 43 31C36 31 34 24 38 20"
+            fill="none"
+            stroke="#F70B28"
+            strokeWidth="3"
+            strokeDasharray="3 4"
+          />
+        </svg>
+        {/* The tag. Its shape is drawn in SVG (a rectangle plus a notched
+            left end) rather than cut with clip-path, so the edges stay
+            smooth once the tag is rotated. */}
+        <div className="relative flex items-center gap-2.5 py-2 pl-10 pr-5 text-navy sm:gap-3 sm:pr-6">
+          <svg
+            aria-hidden="true"
+            className="absolute inset-0 h-full w-full overflow-hidden drop-shadow-[0_5px_6px_rgba(0,0,0,0.35)]"
+          >
+            <rect x="19" y="0" width="100%" height="100%" fill="#ffffff" />
+            <svg width="20" height="100%" viewBox="0 0 20 100" preserveAspectRatio="none">
+              <polygon points="20,0 0,50 20,100" fill="#ffffff" />
+            </svg>
+          </svg>
+          <span
+            aria-hidden="true"
+            className="absolute left-4 top-1/2 h-3 w-3 -translate-y-1/2 rounded-full border-[2.5px] border-cs-red bg-navy"
+          />
+          <ChristmasTree className="relative h-9 w-auto shrink-0 sm:h-11" />
+          <p className="relative leading-tight">
+            <span className="block text-xs text-navy/70 sm:text-sm">To: Future inventors</span>
+            <span className="block text-base font-semibold sm:text-lg">
+              From: <span className="text-cs-red">Santa</span>
+            </span>
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/** A little Christmas tree in the brand's outlined illustration style. */
+function ChristmasTree({ className }: { className: string }) {
+  return (
+    <svg viewBox="0 0 44 56" aria-hidden="true" className={className}>
+      <rect x="18.5" y="44" width="7" height="8" rx="1" fill="#0C1446" />
+      <path
+        d="M22 8L33 22H28L37 33H31L41 45H3L13 33H7L16 22H11Z"
+        fill="#93DB21"
+        stroke="#0C1446"
+        strokeWidth="2"
+        strokeLinejoin="round"
+      />
+      <path d="M14 30.5C19 33 26 33 31 29M10 41C17 44 28 44 35 39" fill="none" stroke="#0C1446" strokeWidth="1.5" strokeLinecap="round" />
+      <circle cx="18" cy="24" r="2.6" fill="#F70B28" stroke="#0C1446" strokeWidth="1.2" />
+      <circle cx="27" cy="34" r="2.6" fill="#ffffff" stroke="#0C1446" strokeWidth="1.2" />
+      <circle cx="15" cy="38" r="2.6" fill="#F70B28" stroke="#0C1446" strokeWidth="1.2" />
+      <circle cx="31" cy="42" r="2.6" fill="#F70B28" stroke="#0C1446" strokeWidth="1.2" />
+      <circle cx="21" cy="40" r="2.2" fill="#3CC7F7" stroke="#0C1446" strokeWidth="1.2" />
+      <path d={SPARKLE_PATH} transform="translate(15.5 0) scale(0.54)" fill="#FFD500" stroke="#0C1446" strokeWidth="2" />
+    </svg>
   );
 }
 

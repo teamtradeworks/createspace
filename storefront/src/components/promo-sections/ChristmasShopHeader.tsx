@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { CandyStripe, ChristmasPill, Sparkle } from "@/components/promo-sections/ChristmasDecor";
+import { CandyStripe, ChristmasKicker, Sparkle } from "@/components/promo-sections/ChristmasDecor";
 
 // Christmas header band for /shop (promo section id "christmas-shop-header").
 // Shown in place of the default <ShopHeader /> only while the "Christmas"
 // promo is live (see config/promo.ts). It is the everyday shop header (the
 // shared PageHeader's navy, blue glow, breadcrumb, headline, subtitle and
 // orbiting illustrations) with the same light festive touches as the
-// Christmas homepage hero: the "Christmas gift ideas" pill, a couple of
+// Christmas homepage hero: the "From Santa" gift tag, a couple of
 // sparkles and the red-and-white candy-cane stripe along the bottom edge. No
 // baubles, so the band stays the same height and the products start where they
 // always do.
@@ -30,7 +30,7 @@ export default function ChristmasShopHeader() {
           <span className="mx-2">/</span>
           <span className="font-medium text-white">Shop</span>
         </nav>
-        <ChristmasPill className="mb-4" />
+        <ChristmasKicker className="mb-4" />
         <h1 className="text-4xl font-semibold leading-[1.05] tracking-tight text-balance md:text-5xl lg:text-6xl">
           STEM kits for <span className="text-cs-orange">curious kids</span>
         </h1>

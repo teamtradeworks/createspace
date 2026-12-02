@@ -1,12 +1,12 @@
 import TrackedLink from "@/components/TrackedLink";
 import HeroCutout from "@/components/HeroCutout";
 import type { PromoSectionProps } from "@/components/promo-sections/types";
-import { CandyStripe, ChristmasPill, Sparkle } from "@/components/promo-sections/ChristmasDecor";
+import { CandyStripe, ChristmasKicker, Sparkle } from "@/components/promo-sections/ChristmasDecor";
 
 // Christmas homepage hero (promo section id "christmas-home-hero"). Shown in
 // place of the default <Hero /> only while the "Christmas" promo is live (see
 // config/promo.ts). It is the everyday hero with a festive dressing: the same
-// heading, copy, astronaut and glows, plus a "Christmas gift ideas" pill, the
+// heading, copy, astronaut and glows, plus a "From Santa" gift tag, the
 // two planets and a green-and-white striped bauble hung on strings,
 // twinkling sparkles and a red-and-white candy-cane stripe along the bottom
 // edge. It makes no delivery-by-Christmas promise, since no last order date
@@ -77,9 +77,9 @@ export default function ChristmasHomeHero({ promo }: PromoSectionProps) {
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-6 lg:grid-cols-2 lg:gap-10">
-          {/* Copy: the everyday hero, with the Christmas pill above it. */}
+          {/* Copy: the everyday hero, with the Christmas kicker above it. */}
           <div className="max-w-xl py-8 lg:py-14 animate-fade-up">
-            <ChristmasPill className="mb-5" />
+            <ChristmasKicker className="mb-5" />
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tight leading-[1.05] text-balance">
               Build. <span className="text-cs-orange">Play.</span>{" "}
               <span className="text-cs-blue">Learn.</span>
