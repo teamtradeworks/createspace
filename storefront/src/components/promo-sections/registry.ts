@@ -3,6 +3,8 @@ import type { PromoSectionId, PromoSlot } from "@/config/promo";
 import type { PromoSectionProps } from "@/components/promo-sections/types";
 import BlackFridayHomeHero from "@/components/promo-sections/BlackFridayHomeHero";
 import BlackFridayShopHeader from "@/components/promo-sections/BlackFridayShopHeader";
+import ChristmasHomeHero from "@/components/promo-sections/ChristmasHomeHero";
+import ChristmasShopHeader from "@/components/promo-sections/ChristmasShopHeader";
 
 // Section id (as used in a promo's `sections`) -> component, per page slot.
 // The types make this exhaustive: an id listed in PROMO_SECTION_IDS without a
@@ -12,8 +14,10 @@ export const PROMO_SECTIONS: {
 } = {
   homeHero: {
     "black-friday-home-hero": BlackFridayHomeHero,
+    "christmas-home-hero": ChristmasHomeHero,
   },
   shopHeader: {
     "black-friday-shop-header": BlackFridayShopHeader,
+    "christmas-shop-header": ChristmasShopHeader,
   },
 };

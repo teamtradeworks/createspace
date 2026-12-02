@@ -38,9 +38,9 @@
 // fill each one. Add an id here when you register a new section.
 export const PROMO_SECTION_IDS = {
   /** The homepage hero (default: components/Hero.tsx). */
-  homeHero: ["black-friday-home-hero"],
+  homeHero: ["black-friday-home-hero", "christmas-home-hero"],
   /** The header band on /shop (default: components/ShopHeader.tsx). */
-  shopHeader: ["black-friday-shop-header"],
+  shopHeader: ["black-friday-shop-header", "christmas-shop-header"],
 } as const satisfies Record<string, readonly string[]>;
 
 export type PromoSlot = keyof typeof PROMO_SECTION_IDS;
@@ -97,6 +97,14 @@ export function activePromoSection<S extends PromoSlot>(
 }
 
 export const PROMOS: Promo[] = [
+  {
+    eyebrow: "CHRISTMAS",
+    heading: "Gifts they'll still be playing with in January.",
+    cta: { label: "Shop STEM gifts", href: "/shop" },
+    startsAt: "2026-12-01",
+    endsAt: "2026-12-25",
+    sections: { homeHero: "christmas-home-hero", shopHeader: "christmas-shop-header" },
+  },
   {
     badge: "Black Friday Sale",
     heading: "Up to 20% off robots, science kits and more.",

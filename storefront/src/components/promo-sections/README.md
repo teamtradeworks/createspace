@@ -27,6 +27,8 @@ Between `startsAt` and `endsAt` (SAST) the page renders the promo's section in t
 | -------------------------- | ------------ | --------------------------- | ----------------- |
 | `black-friday-home-hero`   | `homeHero`   | `BlackFridayHomeHero.tsx`   | Black Friday Sale |
 | `black-friday-shop-header` | `shopHeader` | `BlackFridayShopHeader.tsx` | Black Friday Sale |
+| `christmas-home-hero`      | `homeHero`   | `ChristmasHomeHero.tsx`     | Christmas         |
+| `christmas-shop-header`    | `shopHeader` | `ChristmasShopHeader.tsx`   | Christmas         |
 
 ## Adding a section
 
