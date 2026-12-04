@@ -134,7 +134,26 @@ describe("activePromoSection", () => {
 
   it("falls back to the default (null) before the sale starts or after it ends (SAST)", () => {
     expect(activePromoSection("homeHero", new Date("2026-11-18T21:59:00Z"))).toBeNull();
-    expect(activePromoSection("homeHero", new Date("2026-11-30T22:00:01Z"))).toBeNull();
+    expect(activePromoSection("shopHeader", new Date("2026-11-18T21:59:00Z"))).toBeNull();
+  });
+
+  it("hands the homepage hero to Christmas from 1 Dec through 25 Dec (SAST)", () => {
+    // 00:00:01 SAST on 1 Dec: Black Friday is over, Christmas has started.
+    expect(activePromoSection("homeHero", new Date("2026-11-30T22:00:01Z"))?.id).toBe(
+      "christmas-home-hero",
+    );
+    // 23:59 SAST on 25 Dec = 21:59 UTC
+    expect(activePromoSection("homeHero", new Date("2026-12-25T21:59:00Z"))?.id).toBe(
+      "christmas-home-hero",
+    );
+    expect(activePromoSection("homeHero", new Date("2026-12-25T22:00:01Z"))).toBeNull();
+  });
+
+  it("hands the /shop header to Christmas from 1 Dec through 25 Dec (SAST)", () => {
+    expect(activePromoSection("shopHeader", new Date("2026-12-10T10:00:00Z"))?.id).toBe(
+      "christmas-shop-header",
+    );
+    expect(activePromoSection("shopHeader", new Date("2026-12-25T22:00:01Z"))).toBeNull();
   });
 
   it("leaves a slot the live promo does not fill on its default", () => {

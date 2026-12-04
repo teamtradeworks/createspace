@@ -336,3 +336,40 @@ body {
     transform: rotate(-6deg) translateY(-6px);
   }
 }
+
+/* Christmas hero: twinkling sparkles and gently swinging baubles
+   (decorative). Static under reduced motion. */
+.xmas-twinkle {
+  opacity: 0.85;
+}
+.xmas-swing {
+  transform-origin: 50% -18rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .xmas-twinkle {
+    animation: xmas-twinkle 3.2s ease-in-out infinite both;
+  }
+  .xmas-swing {
+    animation: xmas-swing 6s ease-in-out infinite;
+  }
+}
+@keyframes xmas-twinkle {
+  0%,
+  100% {
+    opacity: 0.85;
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    opacity: 0.25;
+    transform: scale(0.6) rotate(20deg);
+  }
+}
+@keyframes xmas-swing {
+  0%,
+  100% {
+    transform: rotate(-1.2deg);
+  }
+  50% {
+    transform: rotate(1.2deg);
+  }
+}
