@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<!--
+  Organic Instagram story: two new ELECFREAKS kits for micro:bit.
+  Story (1080 x 1920), adapted from feed-portrait-instagram-new-kits-split.html.
+  Same panels: TPBot on yellow, centred headline band, Nezha on white. The navy
+  area at the bottom is left empty (about 1540 to 1660) for a link sticker added in
+  Instagram; the top 180px and bottom 270px hold only colour (organic stories show just the progress bar and name up top).
+  Facts: brief.md (ages from Shopify min/max metafields, checked 2026-12-04).
+-->
+<html lang="en-ZA" data-canvas="meta-story">
+<head>
+  <meta charset="utf-8">
+  <title>New ELECFREAKS kits (story)</title>
+  <link rel="stylesheet" href="../../creative/kit/brand.css">
+  <script src="../../creative/kit/canvas.js"></script>
+  <style>
+    :root { --margin: 64px; --muted: #4A5270; }
+
+    .canvas {
+      position: relative;
+      display: grid;
+      grid-template-rows: 660px 270px 550px 1fr;
+      background: var(--cs-navy);
+      color: var(--cs-navy);
+      font-family: var(--cs-font);
+      overflow: hidden;
+    }
+
+    .panel {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      overflow: hidden;
+    }
+    .panel .copy { position: relative; z-index: 1; }
+
+    /* Panel A: TPBot on yellow. Content sits below the 270px top safe zone. */
+    .tp { background: var(--cs-yellow); grid-template-columns: 570px 1fr; padding-top: 180px; }
+    .tp .shot {
+      position: absolute;
+      left: 30px; top: calc(50% + 90px);
+      width: 470px;
+      transform: translateY(-50%) rotate(-7deg);
+      filter: drop-shadow(0 26px 22px rgba(12,20,70,0.28));
+    }
+    .tp .copy { grid-column: 2; padding: 0 var(--margin) 0 0; }
+
+    /* Panel B: Nezha on white */
+    .nz { background: var(--cs-white); }
+    .nz .copy { grid-column: 1; padding: 0 0 0 var(--margin); }
+    .nz .shot {
+      position: absolute;
+      right: 0; top: 50%;
+      width: 640px;
+      transform: translateY(-50%);
+    }
+
+    .name {
+      margin: 0;
+      font-size: 54px;
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: -0.025em;
+    }
+    .what {
+      margin: 16px 0 0;
+      font-size: 33px;
+      line-height: 1.28;
+    }
+    .nz .what { color: var(--muted); }
+    .age {
+      display: inline-flex;
+      align-items: center;
+      margin-top: 24px;
+      height: 64px;
+      padding: 0 24px;
+      border-radius: 999px;
+      background: var(--cs-navy);
+      color: var(--cs-white);
+      font-size: 32px;
+      font-weight: 600;
+    }
+
+    /* Centre band: the headline */
+    .band {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--cs-white);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cs-blue);
+    }
+    .eyebrow::before, .eyebrow::after {
+      content: ""; width: 34px; height: 3px; border-radius: 2px; background: currentColor;
+    }
+    h1 {
+      margin: 14px 0 0;
+      font-size: 96px;
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: -0.035em;
+    }
+    h1 em { font-style: normal; color: var(--cs-yellow); }
+
+    /* NEW stamp across the yellow/navy seam */
+    .stamp {
+      position: absolute;
+      z-index: 3;
+      right: 70px; top: 660px;
+      display: grid;
+      place-items: center;
+      width: 132px; height: 132px;
+      border-radius: 50%;
+      background: var(--cs-red);
+      color: var(--cs-white);
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 0.95;
+      text-align: center;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      box-shadow: 0 0 0 8px var(--cs-navy);
+      transform: translateY(-50%) rotate(-12deg);
+    }
+
+    /* Bottom: prompt, then an empty slot for the link sticker */
+    .link-area {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 30px;
+      color: var(--cs-white);
+    }
+    .prompt {
+      margin: 0;
+      font-size: 32px;
+      font-weight: 600;
+      color: var(--cs-white);
+    }
+    .prompt span { color: var(--cs-yellow); }
+  </style>
+</head>
+<body>
+  <main class="canvas">
+    <section class="panel tp">
+      <img class="shot" src="images/tpbot-car-cutout.png" alt="Blue ELECFREAKS TPBot robot car with a micro:bit slotted in the top">
+      <div class="copy">
+        <p class="name">TPBot<br>Car Kit</p>
+        <p class="what">Follows lines and dodges<br>walls out of the box.<br>Then they code it.</p>
+        <span class="age">Ages 8 to 14</span>
+      </div>
+    </section>
+
+    <div class="band">
+      <span class="eyebrow">From ELECFREAKS</span>
+      <h1>Two new <em>micro:bit</em> kits</h1>
+    </div>
+    <span class="stamp">Just<br>in!</span>
+
+    <section class="panel nz">
+      <div class="copy">
+        <p class="name">Nezha 48-in-1<br>Inventor's Kit</p>
+        <p class="what">400+ bricks and<br>sensors. Build a fan,<br>a crawler and 46 more.</p>
+        <span class="age">Ages 8 to 16</span>
+      </div>
+      <img class="shot" src="images/nezha-box-and-claw-build.jpg" alt="ELECFREAKS Nezha Inventor's Kit case next to a claw robot built from it">
+    </section>
+
+    <div class="link-area">
+      <p class="prompt">Have a look <span>&#8595;</span></p>
+      <!-- empty: link sticker goes here -->
+    </div>
+  </main>
+</body>
+</html>
