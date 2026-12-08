@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<!--
+  Email banner for the ELECFREAKS new-and-restocked newsletter (December 2026).
+  Two new kits (Nezha Inventor's Kit, TPBot) and two back in stock
+  (Ring:bit Bricks Pack, Cutebot Pro). Upload exports/email-hero.png or .jpg
+  to a Shopify Messaging Image section, linked to /shop?brand=elecfreaks.
+-->
+<html lang="en-ZA" data-canvas="email-hero">
+<head>
+  <meta charset="utf-8">
+  <title>ELECFREAKS new and back</title>
+  <link rel="stylesheet" href="../../creative/kit/brand.css">
+  <script src="../../creative/kit/canvas.js"></script>
+  <style>
+    .canvas {
+      background: var(--cs-navy);
+      color: var(--cs-white);
+      padding: 60px 72px 56px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Light, not shadow (The Glow Not Shadow Rule) */
+    .glow {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(120px);
+      pointer-events: none;
+    }
+    /* Held clear of the edges so every edge stays flat navy and the banner
+       runs straight into the navy email blocks above and below it */
+    .glow--blue { width: 520px; height: 260px; left: 140px; top: 400px; background: rgba(60, 199, 247, 0.25); }
+    .glow--purple { width: 500px; height: 260px; right: 140px; top: 420px; background: rgba(172, 77, 255, 0.22); }
+    .edge-fade {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      box-shadow: inset 0 0 90px 50px var(--cs-navy);
+    }
+
+    .art { position: absolute; pointer-events: none; }
+    .art--planet { width: 200px; right: 56px; top: 40px; transform: rotate(-10deg); }
+    .art--atom { width: 92px; right: 210px; top: 186px; opacity: 0.6; transform: rotate(12deg); }
+
+    header {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    header img { height: 46px; display: block; }
+    .kicker {
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--cs-blue);
+      line-height: 46px;
+    }
+
+    h1 {
+      position: relative;
+      margin: 40px 0 0;
+      font-size: 96px;
+      font-weight: 600;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+    }
+    h1 .new { color: var(--cs-orange); }
+    h1 .back { color: var(--cs-blue); }
+
+    .kits {
+      position: relative;
+      margin-top: auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+    }
+    .kit { position: relative; }
+    .kit:nth-child(1) { transform: rotate(-2.5deg); }
+    .kit:nth-child(2) { transform: rotate(2deg) translateY(-10px); }
+    .kit:nth-child(3) { transform: rotate(-1.5deg); }
+    .kit:nth-child(4) { transform: rotate(2.5deg) translateY(-8px); }
+
+    .kit__photo {
+      width: 100%;
+      aspect-ratio: 1;
+      border-radius: 18px;
+      overflow: hidden;
+      background: var(--cs-white);
+      padding: 0;
+      box-sizing: border-box;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+    }
+    .kit__photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transform: scale(1.04);
+      display: block;
+    }
+
+    .badge {
+      position: absolute;
+      top: -16px;
+      left: 16px;
+      z-index: 1;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      line-height: 1;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+    }
+    .badge--new { background: var(--cs-orange); color: var(--cs-white); }
+    .badge--back { background: var(--cs-blue); color: var(--cs-navy); }
+
+    .kit__name {
+      margin: 16px 0 0;
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 1.1;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="canvas">
+    <div class="glow glow--blue"></div>
+    <div class="glow glow--purple"></div>
+    <div class="edge-fade"></div>
+    <img class="art art--planet" src="../../creative/kit/illustrations/planet-1.svg" alt="">
+    <img class="art art--atom" src="../../creative/kit/illustrations/atom-2.svg" alt="">
+
+    <header>
+      <span class="kicker">ELECFREAKS for micro:bit</span>
+    </header>
+
+    <h1>Two <span class="new">new</span> kits.<br>Two favourites <span class="back">back</span>.</h1>
+
+    <section class="kits">
+      <figure class="kit" style="margin:0">
+        <span class="badge badge--new">New</span>
+        <div class="kit__photo" style="--pos: center"><img src="images/nezha-cover.jpg" alt=""></div>
+        <p class="kit__name">Nezha kit</p>
+      </figure>
+      <figure class="kit" style="margin:0">
+        <span class="badge badge--new">New</span>
+        <div class="kit__photo"><img src="images/tpbot-cover.jpg" alt=""></div>
+        <p class="kit__name">TPBot</p>
+      </figure>
+      <figure class="kit" style="margin:0">
+        <span class="badge badge--back">Back</span>
+        <div class="kit__photo"><img src="images/ringbit-cover.jpg" alt=""></div>
+        <p class="kit__name">Ring:bit</p>
+      </figure>
+      <figure class="kit" style="margin:0">
+        <span class="badge badge--back">Back</span>
+        <div class="kit__photo"><img src="images/cutebot-cover.jpg" alt=""></div>
+        <p class="kit__name">Cutebot Pro</p>
+      </figure>
+    </section>
+  </main>
+</body>
+</html>
