@@ -36,6 +36,7 @@
     "display-mrec": { w: 300, h: 250, safe: { top: 0, right: 0, bottom: 0, left: 0 } },
     // Email images (Shopify Messaging, Resend): 600px column, drawn at 2x
     "email-hero": { w: 1200, h: 800, safe: { top: 0, right: 0, bottom: 0, left: 0 } },
+    "email-card": { w: 1200, h: 1200, safe: { top: 0, right: 0, bottom: 0, left: 0 } },
   };
 
   // Trim sizes in mm, portrait. Append "-landscape" to the name to rotate.

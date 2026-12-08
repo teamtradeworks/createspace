@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<!--
+  Nezha Inventor's Kit product card for the Shopify Messaging newsletter.
+  Upload exports/email-card-nezha.jpg as an Image section linked to
+  /product/elecfreaks-nezha-48-in-1-inventors-kit. Put the description in a
+  Text section and "Meet the Nezha kit" in a Button section below it: text in
+  the image stays readable on a phone only at these sizes.
+-->
+<html lang="en-ZA" data-canvas="email-card">
+<head>
+  <meta charset="utf-8">
+  <title>Nezha email card</title>
+  <link rel="stylesheet" href="../../creative/kit/brand.css">
+  <script src="../../creative/kit/canvas.js"></script>
+  <style>
+    .canvas {
+      background: var(--cs-white);
+      color: var(--cs-navy);
+    }
+
+    /* The card fills the canvas; outside its corners the canvas stays white
+       so it sits flush in a white email column */
+    .card {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      border-radius: 32px 32px 0 0;
+      overflow: hidden;
+    }
+    /* Outline on the top and sides only; the sides fade out towards the
+       bottom so the card runs into the white email with no closing line */
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border: 3px solid #e5e7eb;
+      border-bottom: 0;
+      border-radius: 32px 32px 0 0;
+      pointer-events: none;
+      -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+      mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+    }
+    .card__bar {
+      flex: none;
+      height: 20px;
+      background: var(--cs-orange);
+    }
+    .card__photo {
+      flex: none;
+      height: 720px;
+      overflow: hidden;
+    }
+    .card__photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      display: block;
+    }
+
+    .card__body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 28px;
+      padding: 0 72px;
+    }
+    .tags { display: flex; gap: 18px; }
+    .tag {
+      padding: 12px 28px;
+      border-radius: 999px;
+      font-size: 40px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+    .tag--new { background: var(--cs-navy); color: var(--cs-white); }
+    .tag--info { background: #f5f6fb; color: var(--cs-navy); }
+
+    .row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 32px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 80px;
+      font-weight: 600;
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+    }
+    .price {
+      font-size: 80px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--cs-orange);
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <main class="canvas">
+    <article class="card">
+      <div class="card__bar"></div>
+      <div class="card__photo">
+        <img src="images/nezha-kids-classroom-large.jpg" alt="">
+      </div>
+      <div class="card__body">
+        <div class="tags">
+          <span class="tag tag--new">New</span>
+          <span class="tag tag--info">Ages 8 to 16 · 48 projects</span>
+        </div>
+        <div class="row">
+          <h1>Nezha Inventor's Kit</h1>
+          <span class="price">R 2,480</span>
+        </div>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

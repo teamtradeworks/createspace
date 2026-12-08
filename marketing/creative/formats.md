@@ -53,6 +53,7 @@ Notes:
 | Canvas | Size (px) | Ratio | Where it runs | Keep clear |
 |---|---|---|---|---|
 | `email-hero` | 1200 x 800 | 3:2 | Hero image at the top of a newsletter (Shopify Messaging Image section, or react-email). Shows at 600 x 400, and at about 375px wide on a phone | Nothing enforced. Keep type at 56px or larger so it stays readable at phone width |
+| `email-card` | 1200 x 1200 | 1:1 | One product card in a newsletter (Shopify Messaging Image section): photo, tags, kit name and price. Shows at 600 x 600, and at about 375px wide on a phone. The description and button go in native Text and Button sections below it | Nothing enforced. Kit name and price at 56px or larger; tags no smaller than 40px |
 
 Notes:
 
