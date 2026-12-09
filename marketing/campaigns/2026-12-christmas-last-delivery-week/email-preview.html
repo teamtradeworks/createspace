@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<!--
+  Preview of the Christmas last-delivery-week email as it will look once built
+  in Shopify Messaging from email-shopify-messaging.md. Each block is one
+  Shopify Messaging section with its own background colour (labelled on the
+  left on wide screens). A mock for checking layout, length and copy, not sent
+  from here. Product photos stand in for the ones Shopify pulls itself.
+-->
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christmas last delivery week email preview</title>
+  <style>
+    :root {
+      --navy: #0c1446; --red: #f70b28; --orange: #ff8b00; --yellow: #ffd500;
+      --blue-tint: #dcf4fd; --green-tint: #eaf8d4; --yellow-tint: #fff4bf;
+      --muted: #4a5270;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #e9ecf3; color: var(--navy); font-family: Helvetica, Arial, sans-serif; }
+    .inbox { max-width: 600px; margin: 24px auto 8px; padding: 0 16px; font-size: 13px; color: var(--muted); line-height: 1.5; }
+    .inbox b { color: var(--navy); }
+    .email { max-width: 600px; margin: 0 auto 48px; background: #fff; }
+    .s { position: relative; }
+    .s::before {
+      content: attr(data-s);
+      position: absolute; right: calc(100% + 16px); top: 12px;
+      font: 600 11px/1 Helvetica, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+      color: var(--muted); white-space: nowrap;
+    }
+    @media (max-width: 900px) { .s::before { display: none; } }
+
+    .navy { background: var(--navy); color: #fff; }
+    .yellow { background: var(--yellow); }
+    .t-blue { background: var(--blue-tint); }
+    .t-green { background: var(--green-tint); }
+    .t-yellow { background: var(--yellow-tint); }
+
+    .header { padding: 24px 0 20px; text-align: center; }
+    .header img { width: 180px; display: inline-block; }
+    .hero img { display: block; width: 100%; height: auto; }
+
+    .text { padding: 26px 40px 4px; font-size: 16px; line-height: 1.55; }
+    .text > :last-child { margin-bottom: 0; }
+    .text h2 { margin: 0 0 6px; font-size: 22px; line-height: 1.2; }
+    .text p { margin: 0 0 12px; }
+    .text.center { text-align: center; }
+    .text .label { display: block; margin-bottom: 6px; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+
+    .strip { padding: 16px 24px; text-align: center; font-size: 15px; line-height: 1.5; }
+
+    .button { padding: 8px 40px 32px; text-align: center; }
+    .button a {
+      display: inline-block; padding: 15px 34px; border-radius: 999px;
+      background: var(--orange); color: var(--navy); font-weight: 700; font-size: 16px; text-decoration: none;
+    }
+
+    .products { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 14px 40px 28px; }
+    .product .ph { aspect-ratio: 1; background: #fff; border-radius: 12px; display: grid; place-items: center; overflow: hidden; }
+    .product img { width: 88%; height: 88%; object-fit: contain; }
+    .product h3 { margin: 12px 0 4px; font-size: 15px; line-height: 1.3; }
+    .product .price { margin: 0; font-size: 15px; font-weight: 700; }
+
+    .signoff { padding: 24px 40px 28px; font-size: 16px; line-height: 1.6; }
+    .footer { padding: 28px 40px 32px; font-size: 12px; line-height: 1.7; }
+    .footer a { color: #fff; }
+
+    @media (max-width: 480px) {
+      .text, .button, .products, .signoff, .footer { padding-left: 20px; padding-right: 20px; }
+      .products { gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="inbox">
+    <b>CREATESPACE</b> · <b>Christmas morning, sorted: order by Thursday</b><br>
+    Order by Thursday 17 December. Robots, magnetic builders and circuit kits, all in stock.
+  </div>
+
+  <div class="email">
+    <!-- Navy block: header, hero, intro and button read as one -->
+    <div class="s header navy" data-s="1 Header · navy"><img src="../../creative/kit/logo/logo-on-navy.png" alt="CREATESPACE"></div>
+
+    <div class="s hero navy" data-s="2 Image"><img src="exports/email-hero.png" alt="Christmas morning, sorted. Order by Thursday 17 December."></div>
+
+    <div class="s text center navy" data-s="3 Text · navy">
+      <p>Order on <b>Thursday 17 December</b> to receive it before Christmas.</p>
+    </div>
+
+    <div class="s button navy" data-s="4 Button · navy"><a href="#">Shop Christmas gifts</a></div>
+
+    <!-- Band 1: Blockaroo -->
+    <div class="s text t-green" data-s="5 Text · green tint">
+      <span class="label">Ages 3 to 6 · Blockaroo</span>
+      <h2>Soft magnetic blocks that always click</h2>
+    </div>
+    <div class="s products t-green" data-s="6 Product · green tint">
+      <div class="product">
+        <div class="ph"><img src="images/blockaroo-robot-box.jpg" alt=""></div>
+        <h3>Blockaroo Magnetic Foam Builders - Robot</h3>
+        <p class="price">R 500</p>
+      </div>
+      <div class="product">
+        <div class="ph"><img src="images/blockaroo-castle-box.jpg" alt=""></div>
+        <h3>Blockaroo Magnetic Foam Builders - Castle</h3>
+        <p class="price">R 1,500</p>
+      </div>
+    </div>
+
+    <!-- Band 2: Makerzoid -->
+    <div class="s text t-blue" data-s="7 Text · blue tint">
+      <span class="label">Ages 5 to 14 · Makerzoid</span>
+      <h2>Build a robot, then make it move</h2>
+    </div>
+    <div class="s products t-blue" data-s="8 Product · blue tint">
+      <div class="product">
+        <div class="ph"><img src="images/makerzoid-smart-robot-box.jpg" alt=""></div>
+        <h3>Makerzoid Smart Robot</h3>
+        <p class="price">R 980</p>
+      </div>
+      <div class="product">
+        <div class="ph"><img src="images/makerzoid-robot-master-premium-box.jpg" alt=""></div>
+        <h3>Makerzoid Robot Master Premium</h3>
+        <p class="price">R 2,380</p>
+      </div>
+    </div>
+
+    <!-- Band 3: Snap Circuits -->
+    <div class="s text t-yellow" data-s="9 Text · yellow tint">
+      <span class="label">Ages 8 to 14 · Snap Circuits</span>
+      <h2>Real electronics, no soldering</h2>
+    </div>
+    <div class="s products t-yellow" data-s="10 Product · yellow tint">
+      <div class="product">
+        <div class="ph"><img src="images/snap-circuits-my-home-box.jpg" alt=""></div>
+        <h3>Snap Circuits My Home</h3>
+        <p class="price">R 2,000</p>
+      </div>
+      <div class="product">
+        <div class="ph"><img src="images/snap-circuits-classic-300-box.jpg" alt=""></div>
+        <h3>Snap Circuits Classic 300</h3>
+        <p class="price">R 2,500</p>
+      </div>
+    </div>
+
+    <div class="s strip yellow" data-s="11 Text · yellow">
+      <b>Free delivery on orders over R 1,500</b><br>
+      Makerzoid and Snap Circuits need batteries, so add them to your cart.
+    </div>
+
+    <div class="s signoff" data-s="12 Text · white">
+      Merry Christmas,<br><b>The CREATESPACE Team</b>
+    </div>
+
+    <div class="s footer navy" data-s="13 Footer · navy">
+      Shopify Messaging footer, unchanged<br>
+      <a href="#">Unsubscribe</a>
+    </div>
+  </div>
+</body>
+</html>
