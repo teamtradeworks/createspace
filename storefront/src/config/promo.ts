@@ -96,12 +96,32 @@ export function activePromoSection<S extends PromoSlot>(
   return null;
 }
 
+// Last day to order for delivery before Christmas. The order-by line on the
+// Christmas homepage hero, /shop header and cart shows through 23:59 SAST on
+// this day, then drops out. Keep the Christmas entries below in step with it.
+export const CHRISTMAS_LAST_ORDER_DAY = "2026-12-17";
+
+export function beforeChristmasLastOrder(now: Date = new Date()): boolean {
+  return now <= new Date(`${CHRISTMAS_LAST_ORDER_DAY}T23:59:59+02:00`);
+}
+
 export const PROMOS: Promo[] = [
+  // Christmas, in two parts: until CHRISTMAS_LAST_ORDER_DAY the strip also
+  // says when to order by; from the day after it runs without that line.
+  {
+    eyebrow: "CHRISTMAS",
+    heading: "Gifts they'll still be playing with in January.",
+    body: "Last orders on the 17th for Christmas delivery.",
+    cta: { label: "Shop STEM gifts", href: "/shop" },
+    startsAt: "2026-12-01",
+    endsAt: "2026-12-17",
+    sections: { homeHero: "christmas-home-hero", shopHeader: "christmas-shop-header" },
+  },
   {
     eyebrow: "CHRISTMAS",
     heading: "Gifts they'll still be playing with in January.",
     cta: { label: "Shop STEM gifts", href: "/shop" },
-    startsAt: "2026-12-01",
+    startsAt: "2026-12-18",
     endsAt: "2026-12-25",
     sections: { homeHero: "christmas-home-hero", shopHeader: "christmas-shop-header" },
   },

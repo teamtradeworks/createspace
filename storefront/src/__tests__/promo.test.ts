@@ -1,6 +1,7 @@
 import { describe, it, expect } from "vitest";
 import {
   isPromoActive,
+  beforeChristmasLastOrder,
   activePromos,
   activeNavPromo,
   activePromoSection,
@@ -206,5 +207,16 @@ describe("PROMOS sections", () => {
       expect(p.startsAt, p.badge).toBeTruthy();
       expect(p.endsAt, p.badge).toBeTruthy();
     }
+  });
+});
+
+describe("beforeChristmasLastOrder", () => {
+  it("is true through 23:59:59 SAST on 17 December", () => {
+    expect(beforeChristmasLastOrder(new Date("2026-12-09T08:00:00Z"))).toBe(true);
+    expect(beforeChristmasLastOrder(new Date("2026-12-17T21:59:59Z"))).toBe(true);
+  });
+
+  it("is false from midnight SAST on 18 December", () => {
+    expect(beforeChristmasLastOrder(new Date("2026-12-17T22:00:00Z"))).toBe(false);
   });
 });
