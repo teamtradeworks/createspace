@@ -8,7 +8,7 @@
  * Used by the homepage category chips and the shop page filter — keep this the
  * single source of truth so the two can't drift apart.
  */
-type Category = {
+export type Category = {
   id: string;
   label: string;
   icon: string; // monochrome line icon, used in the nav dropdown and shop filter
@@ -63,6 +63,13 @@ export const CATEGORIES: Category[] = [
     illustration: "/images/illustrations/beaker.svg",
     color: "#93DB21",
   },
+  {
+    id: "maths-logic",
+    label: "Maths & Logic",
+    icon: "/images/icons/puzzle-piece.svg",
+    illustration: "/images/illustrations/puzzle.svg",
+    color: "#AC4DFF",
+  },
 ];
 
 // The Shopify `category:<tag>` values a category id filters on. Falls back to
@@ -70,4 +77,13 @@ export const CATEGORIES: Category[] = [
 // still resolve to their tag.
 export function categoryMatchTags(id: string): string[] {
   return CATEGORIES.find((c) => c.id === id)?.matchTags ?? [id];
+}
+
+// The categories that at least one live product is tagged into, in their
+// configured order. A category with no products yet (e.g. a new one whose
+// products are still being tagged in Shopify) stays hidden from the nav, the
+// homepage chips and the shop filter, so nobody lands on an empty page.
+export function categoriesWithProducts(products: { tags?: string[] }[]): Category[] {
+  const tags = new Set(products.flatMap((p) => p.tags ?? []));
+  return CATEGORIES.filter((c) => categoryMatchTags(c.id).some((t) => tags.has(`category:${t}`)));
 }

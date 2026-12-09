@@ -122,7 +122,14 @@ const PROMO_PILL_CLASS =
 const PROMO_TAG_CLASS =
   "origin-[70%_30%] motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:-rotate-12";
 
-export default function Header({ navPromo = null }: { navPromo?: NavPromo | null }) {
+export default function Header({
+  navPromo = null,
+  categoryIds,
+}: {
+  navPromo?: NavPromo | null;
+  // Categories with live products (see getLiveCategoryIds); empty ones are hidden.
+  categoryIds: string[];
+}) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileEducationOpen, setMobileEducationOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
@@ -483,7 +490,7 @@ export default function Header({ navPromo = null }: { navPromo?: NavPromo | null
                   Shop by category
                 </p>
                 <ul className="space-y-3">
-                  {CATEGORIES.map((category) => (
+                  {CATEGORIES.filter((c) => categoryIds.includes(c.id)).map((category) => (
                     <li key={category.id}>
                       <Link
                         href={`/shop?category=${category.id}`}

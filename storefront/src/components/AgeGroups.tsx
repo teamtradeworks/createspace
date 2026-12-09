@@ -2,6 +2,7 @@ import AgeGroupCard from "@/components/AgeGroupCard";
 import CategoryChips from "@/components/CategoryChips";
 import BrandDecor from "@/components/BrandDecor";
 import TrackedLink from "@/components/TrackedLink";
+import { getLiveCategoryIds } from "@/lib/shopify";
 
 const ageGroups = [
   {
@@ -50,7 +51,8 @@ const ageGroups = [
   },
 ];
 
-export default function AgeGroups() {
+export default async function AgeGroups() {
+  const categoryIds = await getLiveCategoryIds();
   return (
     <section className="relative overflow-hidden py-16 md:py-20 bg-gray-50">
       <BrandDecor
@@ -95,7 +97,7 @@ export default function AgeGroups() {
           ))}
         </div>
 
-        <CategoryChips />
+        <CategoryChips categoryIds={categoryIds} />
       </div>
     </section>
   );

@@ -1,4 +1,4 @@
-import { searchProducts } from "@/lib/shopify";
+import { searchProducts, getLiveCategoryIds } from "@/lib/shopify";
 import ProductCard from "@/components/ProductCard";
 import SearchInput from "@/components/SearchInput";
 import SearchResultsTracker from "@/components/SearchResultsTracker";
@@ -17,9 +17,10 @@ export default async function SearchPage({
 }) {
   const { q } = await searchParams;
   const query = q?.trim() || "";
-  const { kind, products } = query
-    ? await searchProducts(query)
-    : { kind: "none" as const, products: [] };
+  const [{ kind, products }, categoryIds] = await Promise.all([
+    query ? searchProducts(query) : Promise.resolve({ kind: "none" as const, products: [] }),
+    getLiveCategoryIds(),
+  ]);
 
   const grid = (
     <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
@@ -105,6 +106,7 @@ export default async function SearchPage({
                   Try a different spelling, or pick a category to browse.
                 </p>
                 <CategoryChips
+                  categoryIds={categoryIds}
                   event="search_category_clicked"
                   className="flex flex-wrap justify-center gap-2 md:gap-3"
                 />
@@ -125,6 +127,7 @@ export default async function SearchPage({
               Type a search term above to find STEM kits, robots, electronics, and more.
             </p>
             <CategoryChips
+                  categoryIds={categoryIds}
               event="search_category_clicked"
               className="flex flex-wrap justify-center gap-2 md:gap-3"
             />

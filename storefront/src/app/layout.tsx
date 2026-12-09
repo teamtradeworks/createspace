@@ -5,6 +5,7 @@ import Script from "next/script";
 import "./globals.css";
 import Header from "@/components/Header";
 import { activeNavPromo } from "@/config/promo";
+import { getLiveCategoryIds } from "@/lib/shopify";
 import Footer from "@/components/Footer";
 import CartToast from "@/components/CartToast";
 import { CartProvider } from "@/context/CartContext";
@@ -52,7 +53,7 @@ export const metadata: Metadata = {
 // even on pages that fetch nothing else.
 export const revalidate = 300;
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
@@ -60,6 +61,7 @@ export default function RootLayout({
   // Decided on the server, where the page is rendered, so the HTML and the
   // hydrated header always agree on whether a promotion is live.
   const navPromo = activeNavPromo();
+  const categoryIds = await getLiveCategoryIds();
 
   return (
     <html lang="en" className={outfit.variable}>
@@ -77,7 +79,7 @@ export default function RootLayout({
         )}
         <OrganizationJsonLd />
         <CartProvider>
-          <Header navPromo={navPromo} />
+          <Header navPromo={navPromo} categoryIds={categoryIds} />
           <main className="flex-1">{children}</main>
           <Footer />
           <Suspense fallback={null}>

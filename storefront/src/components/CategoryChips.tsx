@@ -6,6 +6,8 @@ import { capture } from "@/lib/analytics";
 import { CATEGORIES } from "@/config/categories";
 
 interface CategoryChipsProps {
+  /** Categories with live products (see getLiveCategoryIds); empty ones are hidden. */
+  categoryIds: string[];
   /** Analytics event fired on click. Override so each surface is distinguishable. */
   event?: string;
   /** Container classes, for surfaces that need different alignment or spacing. */
@@ -13,12 +15,13 @@ interface CategoryChipsProps {
 }
 
 export default function CategoryChips({
+  categoryIds,
   event = "home_page_category_clicked",
   className = "mt-8 flex flex-wrap gap-2 md:gap-3",
-}: CategoryChipsProps = {}) {
+}: CategoryChipsProps) {
   return (
     <div className={className}>
-      {CATEGORIES.map((category) => (
+      {CATEGORIES.filter((c) => categoryIds.includes(c.id)).map((category) => (
         <Link
           key={category.id}
           href={`/shop?category=${category.id}`}
