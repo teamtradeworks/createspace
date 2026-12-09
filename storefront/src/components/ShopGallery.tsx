@@ -6,7 +6,7 @@ import { Product, isOnSale } from "@/lib/shopify";
 import ProductCard from "@/components/ProductCard";
 import TagIcon from "@/components/TagIcon";
 import { capture } from "@/lib/analytics";
-import { CATEGORIES } from "@/config/categories";
+import { CATEGORIES, categoriesWithProducts } from "@/config/categories";
 import { BRANDS } from "@/config/brands";
 import {
   AGE_BANDS,
@@ -122,6 +122,10 @@ export default function ShopGallery({
   // Whether anything in the catalogue is discounted at all — drives the empty
   // state when someone lands on ?sale=true during a quiet week.
   const saleCount = useMemo(() => products.filter((p) => isOnSale(p)).length, [products]);
+  const liveCategoryIds = useMemo(
+    () => new Set(categoriesWithProducts(products).map((c) => c.id)),
+    [products],
+  );
 
   // Whether a product satisfies one candidate value on a single axis.
   const matchesValue = (p: Product, axis: Axis, value: string): boolean => {
@@ -243,6 +247,13 @@ export default function ShopGallery({
     setSelectedSale([]);
   };
 
+  // Only categories that have products are offered, so a new category stays
+  // hidden until its products are tagged. One already in the URL stays listed
+  // so it can still be toggled off.
+  const categoryOptions = CATEGORIES.filter(
+    (c) => liveCategoryIds.has(c.id) || selectedCategories.includes(c.id),
+  ).map((c) => ({ value: c.id, label: c.label, icon: c.illustration }));
+
   // Flat list of active selections for the removable-chip row.
   const labelFor = (axis: Axis, value: string): string => {
     if (axis === "sale") return SALE_LABEL;
@@ -298,7 +309,7 @@ export default function ShopGallery({
       <FilterGroup
         title="Category"
         axis="category"
-        options={CATEGORIES.map((c) => ({ value: c.id, label: c.label, icon: c.illustration }))}
+        options={categoryOptions}
         selected={selectedCategories}
         facetCount={facetCount}
         onToggle={toggle}

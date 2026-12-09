@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 0 104 106">
+  <defs>
+    <style>
+      .cls-1 {
+        mix-blend-mode: multiply;
+      }
+
+      .cls-1, .cls-2 {
+        fill: #ac4dff;
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke-linecap: round;
+      }
+
+      .cls-3, .cls-2 {
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+        stroke-linejoin: round;
+      }
+
+      .cls-4 {
+        isolation: isolate;
+      }
+    </style>
+  </defs>
+  <g class="cls-4">
+    <g id="Layer_1" data-name="Layer 1">
+      <g>
+        <path class="cls-2" d="M20,30h25c2,0,1-4,0-8a11,11,0,1,1,20,0c-1,4-2,8,0,8h25v25c0,2,4,1,8,0a11,11,0,1,1,0,20c-4-1-8-2-8,0v25H20Z"/>
+        <path class="cls-1" d="M78,31h11v68H21V88h57Z"/>
+        <line class="cls-3" x1="27" y1="38" x2="27" y2="54"/>
+        <line class="cls-3" x1="33" y1="38" x2="33" y2="47"/>
+      </g>
+    </g>
+  </g>
+</svg>

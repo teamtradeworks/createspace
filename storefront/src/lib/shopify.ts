@@ -1,3 +1,4 @@
+import { CATEGORIES, categoriesWithProducts } from "@/config/categories";
 import { fuzzySearchProducts, type CatalogueSearchResult } from "@/lib/fuzzy-search";
 
 const domain = process.env.NEXT_PUBLIC_SHOPIFY_STORE_DOMAIN!;
@@ -343,6 +344,39 @@ export async function getCollectionProducts(
     collection: collectionData,
     products: products.edges.map((edge) => edge.node),
   };
+}
+
+// Ids of the categories that have at least one product in the shop
+// collection, for the nav, homepage chips and search page (the shop grid works
+// this out from the products it already has). Reads tags only, so it is cheap
+// to call from the root layout. If Shopify is unreachable, every category is
+// shown, as before categories were gated, rather than an empty menu.
+const CATEGORY_TAGS_QUERY = `
+  query CategoryTags($handle: String!) {
+    collection(handle: $handle) {
+      products(first: 250) {
+        nodes {
+          tags
+        }
+      }
+    }
+  }
+`;
+
+export async function getLiveCategoryIds(): Promise<string[]> {
+  try {
+    const data = await shopifyFetch<{
+      collection: { products: { nodes: { tags: string[] }[] } } | null;
+    }>({
+      query: CATEGORY_TAGS_QUERY,
+      variables: { handle: SHOP_COLLECTION_HANDLE },
+    });
+    if (!data.collection) return CATEGORIES.map((c) => c.id);
+    return categoriesWithProducts(data.collection.products.nodes).map((c) => c.id);
+  } catch (error) {
+    console.error("Failed to load category tags", error);
+    return CATEGORIES.map((c) => c.id);
+  }
 }
 
 // Search products by text query using client-side fuzzy matching.
