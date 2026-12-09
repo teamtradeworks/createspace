@@ -7,6 +7,7 @@ import { capture } from "@/lib/analytics";
 import { useCart, getAvailableItems, type CartItem } from "@/context/CartContext";
 import { gtmViewCart, gtmBeginCheckout } from "@/lib/gtm";
 import { formatPrice } from "@/lib/shopify";
+import { beforeChristmasLastOrder } from "@/config/promo";
 import {
   DELIVERY_CONFIG,
   qualifiesForFreeDelivery,
@@ -60,6 +61,13 @@ export default function CartPage() {
     .filter((item) => !item.digital)
     .reduce((sum, item) => sum + lineTotal(item), 0);
   const deliveryCost = allDigital ? 0 : calculateDeliveryCost(physicalSubtotal);
+  // Christmas order-by reminder: only for carts with something to deliver, and
+  // not when an item is on back-order (7-14 days), which wouldn't make it.
+  const physicalItems = availableItems.filter((item) => !item.digital);
+  const showChristmasOrderBy =
+    beforeChristmasLastOrder() &&
+    physicalItems.length > 0 &&
+    !physicalItems.some((item) => item.currentlyNotInStock);
 
   // Reset the checkout button if the user returns via the browser's bfcache
   // (e.g. clicking back from Shopify checkout) — otherwise it stays stuck on
@@ -608,6 +616,25 @@ export default function CartPage() {
                               showCents: true,
                             })}{" "}
                             more for FREE delivery!
+                          </p>
+                        )}
+                        {showChristmasOrderBy && (
+                          <p className="flex items-center gap-1.5 text-xs font-medium text-navy">
+                            <svg
+                              className="h-4 w-4 shrink-0 text-cs-red"
+                              fill="none"
+                              viewBox="0 0 24 24"
+                              stroke="currentColor"
+                              strokeWidth={2}
+                              aria-hidden="true"
+                            >
+                              <path
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                d="M12 8v13m0-13V6a2 2 0 1 1 2 2h-2Zm0 0V5.5A2.5 2.5 0 1 0 9.5 8H12Zm-7 4h14M5 12a2 2 0 1 1 0-4h14a2 2 0 1 1 0 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"
+                              />
+                            </svg>
+                            Last orders on the 17th for Christmas delivery.
                           </p>
                         )}
                       </>

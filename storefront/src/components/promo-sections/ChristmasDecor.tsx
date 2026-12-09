@@ -2,6 +2,8 @@
 // hero and the /shop header), so both look the same. The animations live in
 // globals.css (.xmas-twinkle, .xmas-swing) and stop under reduced motion.
 
+import { beforeChristmasLastOrder } from "@/config/promo";
+
 // A four-point sparkle, as used on the Christmas ads.
 const SPARKLE_PATH =
   "M12 0C12.6 6.6 17.4 11.4 24 12C17.4 12.6 12.6 17.4 12 24C11.4 17.4 6.6 12.6 0 12C6.6 11.4 11.4 6.6 12 0Z";
@@ -113,5 +115,35 @@ export function CandyStripe() {
         backgroundImage: "repeating-linear-gradient(-45deg, #F70B28 0 12px, #ffffff 12px 24px)",
       }}
     />
+  );
+}
+
+/**
+ * "Last orders on the 17th for Christmas delivery." with a red gift
+ * icon, for the navy Christmas headers. Renders nothing after the last order
+ * date, so it drops out without a code change.
+ */
+export function OrderByLine({ className = "" }: { className?: string }) {
+  if (!beforeChristmasLastOrder()) return null;
+  return (
+    <p className={`flex items-center gap-2 text-base font-semibold text-white ${className}`}>
+      <svg
+        className="h-5 w-5 shrink-0 text-cs-red"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+        strokeWidth={2}
+        aria-hidden="true"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          d="M12 8v13m0-13V6a2 2 0 1 1 2 2h-2Zm0 0V5.5A2.5 2.5 0 1 0 9.5 8H12Zm-7 4h14M5 12a2 2 0 1 1 0-4h14a2 2 0 1 1 0 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"
+        />
+      </svg>
+      <span>
+        Last orders on the <span className="text-cs-yellow">17th</span> for Christmas delivery.
+      </span>
+    </p>
   );
 }

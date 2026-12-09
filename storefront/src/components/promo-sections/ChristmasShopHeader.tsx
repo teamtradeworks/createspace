@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CandyStripe, ChristmasKicker, Sparkle } from "@/components/promo-sections/ChristmasDecor";
+import { CandyStripe, ChristmasKicker, OrderByLine, Sparkle } from "@/components/promo-sections/ChristmasDecor";
 
 // Christmas header band for /shop (promo section id "christmas-shop-header").
 // Shown in place of the default <ShopHeader /> only while the "Christmas"
@@ -8,8 +8,9 @@ import { CandyStripe, ChristmasKicker, Sparkle } from "@/components/promo-sectio
 // orbiting illustrations) with the same light festive touches as the
 // Christmas homepage hero: the "From Santa" gift tag, a couple of
 // sparkles and the red-and-white candy-cane stripe along the bottom edge. No
-// baubles, so the band stays the same height and the products start where they
-// always do.
+// baubles. Until the last order date it adds the order-by line under the
+// subtitle (one line taller); after that it is the same height as the
+// everyday header.
 export default function ChristmasShopHeader() {
   return (
     <header className="relative isolate overflow-hidden bg-navy text-white">
@@ -37,6 +38,7 @@ export default function ChristmasShopHeader() {
         <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/80 md:text-xl">
           From first circuits to advanced coding, sorted by age and skill.
         </p>
+        <OrderByLine className="mt-4" />
       </div>
       {/* Orbiting brand illustrations, as in PageHeader */}
       {/* eslint-disable-next-line @next/next/no-img-element -- decorative inline SVG */}

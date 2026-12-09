@@ -1,7 +1,7 @@
 import TrackedLink from "@/components/TrackedLink";
 import HeroCutout from "@/components/HeroCutout";
 import type { PromoSectionProps } from "@/components/promo-sections/types";
-import { CandyStripe, ChristmasKicker, Sparkle } from "@/components/promo-sections/ChristmasDecor";
+import { CandyStripe, ChristmasKicker, OrderByLine, Sparkle } from "@/components/promo-sections/ChristmasDecor";
 
 // Christmas homepage hero (promo section id "christmas-home-hero"). Shown in
 // place of the default <Hero /> only while the "Christmas" promo is live (see
@@ -9,8 +9,9 @@ import { CandyStripe, ChristmasKicker, Sparkle } from "@/components/promo-sectio
 // heading, copy, astronaut and glows, plus a "From Santa" gift tag, the
 // two planets and a green-and-white striped bauble hung on strings,
 // twinkling sparkles and a red-and-white candy-cane stripe along the bottom
-// edge. It makes no delivery-by-Christmas promise, since no last order date
-// is confirmed.
+// edge. Until the last order date it also says when to order by for
+// delivery before Christmas (<OrderByLine />), which drops out on its own.
+
 // A brand planet hung like a bauble: a grey cap, and a string that rises out of
 // the hero and fades out. The whole thing swings gently from a point far above.
 function Bauble({
@@ -90,6 +91,7 @@ export default function ChristmasHomeHero({ promo }: PromoSectionProps) {
                 Inspiring tomorrow&apos;s engineers, inventors, doctors and scientists.
               </span>
             </p>
+            <OrderByLine className="mt-5" />
             <div className="mt-8 flex flex-wrap gap-4">
               <TrackedLink
                 href={promo.cta.href}
