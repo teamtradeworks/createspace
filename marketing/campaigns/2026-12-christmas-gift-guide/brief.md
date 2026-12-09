@@ -108,6 +108,131 @@ Each file carries its origin as an embedded comment. Girls and boys both appear.
 
 Copy follows `voice-and-tone.md`: no dashes, no banned phrases, money as `R 1,500`. The humanizer rules were applied by hand, without running the skill.
 
+### Copy options per variant
+
+Three primary texts and three headlines for each variant; any primary text works with any headline. Description for all: "Free delivery over R 1,500". Button: Shop now. At most one emoji per primary text, none in headlines. No prices yet: recheck full (non-sale) prices on the live pages and add them before upload where the variant calls for them.
+
+#### January calendar (`*-january.html`)
+
+1. > What January could look like after Christmas 🗓️
+   >
+   > 2 Jan: built robot #37
+   > 9 Jan: burglar alarm caught my brother
+   > 27 Jan: VinciBot in Python now
+   >
+   > Makerzoid Robot Master Premium (ages 6 to 14): 200+ robots to build and code
+   > Snap Circuits Explorer Junior (8 to 12): 101 projects, from a doorbell to a burglar alarm
+   > MatataStudio VinciBot (8 to 12): a robot they code in blocks, then Python
+   >
+   > Free delivery on orders over R 1,500.
+2. > Unwrapped in December. Still playing in January 🎁
+   >
+   > Each of these kits has plenty to work through: 200+ robots to build, 101 circuit projects and a robot that moves from block coding to Python.
+   >
+   > Makerzoid Robot Master Premium (6 to 14), Snap Circuits Explorer Junior (8 to 12) and MatataStudio VinciBot (8 to 12).
+   >
+   > Free delivery on orders over R 1,500.
+3. > Three Christmas gifts with enough in the box to last the holidays 🤖
+   >
+   > Robots to build, circuits to snap together and a robot to code. Ages 6 to 14.
+   >
+   > Free delivery on orders over R 1,500.
+
+**Headlines:** Gifts they'll still use in January / Unwrapped in December, still playing / Three STEM gifts that keep going
+
+The calendar is an imagined child's January, so option 1 says "could look like" rather than presenting it as a real customer's diary.
+
+#### Single kit (`*-robot-master.html`)
+
+1. > 🎁 One gift, 200+ robots.
+   >
+   > The Makerzoid Robot Master Premium has 600+ pieces. Your child builds a robot, codes it to move in the app, then takes it apart and builds another.
+   >
+   > The 47 lessons start simple and get harder as they go.
+   >
+   > Ages 6 to 14. Free delivery on orders over R 1,500.
+2. > The school holidays are long. This kit helps 🤖
+   >
+   > The Makerzoid Robot Master Premium has 600+ pieces and instructions for 200+ robots. They build one, program it with drag-and-drop blocks in the app, then start on the next.
+   >
+   > Ages 6 to 14. Free delivery on orders over R 1,500.
+3. > Build a robot. Code it. Take it apart. Build another 🔁
+   >
+   > 600+ pieces and 200+ robots in one box, for ages 6 to 14.
+   >
+   > Makerzoid Robot Master Premium. Free delivery on orders over R 1,500.
+
+**Headlines:** 200+ robots in one Christmas gift / Something to build all holiday / A robot kit for ages 6 to 14
+
+#### Range (`*-range.html`)
+
+1. > Four gifts that keep going after Christmas morning 🎄
+   >
+   > Makerzoid Robot Master Premium (ages 6 to 14): 200+ robots to build and code
+   > MatataStudio VinciBot (8 to 12): a robot they code in blocks, then Python
+   > NASA Lunar Telescope (8+): craters on the Moon, up close at 90x
+   > Makerzoid Smart Robot (6+): 72+ robots that move on their own, no app or coding
+   >
+   > Free delivery on orders over R 1,500.
+2. > Christmas is one day. The school holidays last for weeks 🗓️
+   >
+   > Each of these kits has enough in the box to keep going: 200+ robots to build, coding that moves up to Python, a telescope for clear nights, and 72 robots that need no screen.
+   >
+   > Ages 6 to 14. Free delivery on orders over R 1,500.
+3. > Four STEM gifts for ages 6 to 14 🎁
+   >
+   > Robots to build, robots to code, and a telescope for the Moon.
+   >
+   > Free delivery on orders over R 1,500.
+4. > Some gifts get finished on Boxing Day. These ones grow with them 🤖
+   >
+   > Makerzoid Robot Master Premium (ages 6 to 14): 200+ robots, from simple builds to ones they code in the app
+   > MatataStudio VinciBot (8 to 12): starts with block coding and moves on to Python
+   > NASA Lunar Telescope (8+): a new view of the Moon every clear night
+   > Makerzoid Smart Robot (6+): 72+ robots to build, each one different from the last
+   >
+   > Free delivery on orders over R 1,500.
+5. > The best part of a building kit is the next build 🎁
+   >
+   > Our four picks have hundreds of robots between them, coding that gets harder as they get better, and a telescope that's ready whenever the Moon is out.
+   >
+   > Ages 6 to 14. Free delivery on orders over R 1,500.
+6. > Looking for a gift that's still on the table in March? 🎄
+   >
+   > Three of these kits come apart and build into something new, so there's always another robot to make or another line of code to try.
+   >
+   > Four STEM gifts for ages 6 to 14. Free delivery on orders over R 1,500.
+
+**Headlines:** Gifts they'll still use in January / STEM gifts for ages 6 to 14 / Robots, coding and the Moon
+
+Option 2 makes the long-lasting point through the school holidays instead of claiming most toys are forgotten (see "Not claiming"). Option 6 says "three of these kits" because the telescope doesn't come apart.
+
+#### Engineering-play (`*-engineering-play.html`)
+
+1. > A Christmas gift with three levels to work through 🎁
+   >
+   > Level 1: building structures that stand up and balance
+   > Level 2: adding gears and motors so the robots move
+   > Level 3: coding them in Scratch and using sensors
+   >
+   > The Makerzoid Robot Master Premium has 47 video lessons that take your child through all three, with 600+ pieces and 200+ robots to build along the way.
+   >
+   > Ages 6 to 14. Free delivery on orders over R 1,500.
+2. > They'll think they're playing with robots. They're also learning how gears, motors and code work 🤖
+   >
+   > The Makerzoid Robot Master Premium starts with simple builds and works up to programming robots with sensors, across 47 video lessons.
+   >
+   > Ages 6 to 14. Free delivery on orders over R 1,500.
+3. > Simple enough for a 6-year-old. Still a challenge at 14 ⚙️
+   >
+   > The Makerzoid Robot Master Premium has three levels of lessons, from building frames to coding robots that react with sensors.
+   >
+   > Free delivery on orders over R 1,500.
+
+**Headlines:** Real engineering, wrapped up as play / A robot kit that grows with them / From first build to coding robots
+
+Level facts (structures, gears and motion, Scratch and sensors; 47 video lessons) come from `assets/product/makerzoid-robot-master-premium/content.md`.
+
 ## Constraints
 
 - Christmas styling stays on brand: navy and white with accent colours, Outfit, with Caveat only for the child's handwriting. The festive touch is "Dear Father Christmas" and one doodled star, not snow or red-and-green.

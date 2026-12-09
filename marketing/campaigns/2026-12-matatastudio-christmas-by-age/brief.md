@@ -85,6 +85,33 @@ Packshots from the Shopify CDN (each product's first image), resized to 700px:
 
 **On-image headline:** "Christmas gifts, sorted by age."
 
+### Copy options
+
+Three primary texts and three headlines; any primary text works with any headline. Description and button as above. No prices: the live prices on 2026-11-26 were Black Friday prices.
+
+1. > Not sure which STEM gift to get? Start with their age 🎁
+   >
+   > Ages 3 to 5: Tale-Bot Pro, a robot they code with buttons, no screen needed
+   > Ages 6 to 8: Digital Microscope, with its own built-in screen
+   > Ages 9 to 12: VinciBot, coding in blocks first, then Python
+   > Ages 13+: Nous AI Set, a robot they build and train themselves
+   >
+   > Free delivery on orders over R 1,500.
+2. > Buying for more than one child this Christmas? 🎄
+   >
+   > We've picked one MatataStudio kit for each age group, from a screen-free robot for preschoolers to an AI robot that teens build and train.
+   >
+   > Free delivery on orders over R 1,500.
+3. > Four ages, four MatataStudio gifts 🤖
+   >
+   > A screen-free robot for ages 3 to 5, a digital microscope for 6 to 8, VinciBot for 9 to 12 and the Nous AI Set for teens.
+   >
+   > Free delivery on orders over R 1,500.
+
+**Headlines:** STEM gifts, sorted by age / From first robot to real AI / Find the right kit for their age
+
+These avoid "for every age", which overclaims in the same way as the "every child" phrases in `voice-and-tone.md`.
+
 ## Open questions
 
 1. Last order date for Christmas delivery (needs The Courier Guy cut-off).

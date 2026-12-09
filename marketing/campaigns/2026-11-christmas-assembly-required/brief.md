@@ -74,6 +74,41 @@ Ages 3 to teens: the live `/shop` age filter runs from 3-5 to 13+ (checked 2026-
 
 Copy follows `voice-and-tone.md`: no dashes, no banned phrases, money as `R 1,500`. Humanizer rules applied by hand.
 
+### Copy options
+
+Primary texts and headlines to test; any primary text works with any headline. Description: "Free delivery over R 1,500". Button: Shop now. They describe what a child could do, not how long they will play (see "Not claiming"). No price: recheck the full price on the live product page before adding one.
+
+1. > "Some assembly required" usually means a late night on Christmas Eve. On this one, the building is the gift 🎁
+   >
+   > The Makerzoid Robot Master Premium has 600+ pieces and instructions for 200+ robots. Your child builds one, codes it in the app, then takes it apart and starts the next.
+   >
+   > Ages 6 to 14. Free delivery on orders over R 1,500.
+2. > Unwrap it. Build it. Code it. Build the next one 🔁
+   >
+   > There are 200+ robots in the box, so step 4 comes round again and again. The 47 lessons start simple and get harder as your child gets better.
+   >
+   > Makerzoid Robot Master Premium, ages 6 to 14. Free delivery on orders over R 1,500.
+3. > One box, 200+ robots, and a whole holiday to build them 🤖
+   >
+   > Makerzoid Robot Master Premium, for ages 6 to 14. Free delivery on orders over R 1,500.
+4. > The long summer holidays. 200+ robots in the box 🤖
+   >
+   > With the Makerzoid Robot Master Premium, your child can build a new robot whenever they like, code it in the app to make it move, then take it apart for the next one.
+   >
+   > Ages 6 to 14. Free delivery on orders over R 1,500.
+5. > For the hot afternoons, the rainy days and the "I'm bored" moments these holidays ☀️
+   >
+   > The Makerzoid Robot Master Premium has 600+ pieces and 47 lessons that start simple and get harder. Your child builds a robot, codes it, and starts on the next one.
+   >
+   > Ages 6 to 14. Free delivery on orders over R 1,500.
+6. > Christmas morning they open the box. By back-to-school they could be coding their own robot designs 🎄
+   >
+   > The Makerzoid Robot Master Premium goes from simple first builds to robots they program in the app, with 200+ models in between.
+   >
+   > Ages 6 to 14. Free delivery on orders over R 1,500.
+
+**Headlines:** The gift that keeps building / 200+ robots in one box / Christmas gifts they build themselves
+
 ## Constraints
 
 - **Design (built 2026-11-26, `feed-portrait.html`, styles in `assembly.css`):** a kit's assembly instruction sheet on a navy ground printed like gift wrap (yellow and white stars scattered by hand in `stars.svg`, not a repeat, and kept clear of the text). The sheet is headed "Assembly instructions" with "Christmas morning onwards" on the right, and holds four numbered steps, each a photo of the Makerzoid Robot Master Premium: 1 "Unwrap it.", 2 "Build it.", 3 "Code it.", 4 "Build the next one." Orange chevrons link the steps. Footer: "Makerzoid Robot Master Premium" and "Ages 6-14 · Free delivery over R 1,500" left, orange "Shop the kit" CTA right. Christmas comes through the gift-wrap stars and the sheet note only, not snow or red-and-green.
