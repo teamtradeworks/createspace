@@ -99,7 +99,7 @@ export function activePromoSection<S extends PromoSlot>(
 // Last day to order for delivery before Christmas. The order-by line on the
 // Christmas homepage hero, /shop header and cart shows through 23:59 SAST on
 // this day, then drops out. Keep the Christmas entries below in step with it.
-export const CHRISTMAS_LAST_ORDER_DAY = "2026-12-17";
+const CHRISTMAS_LAST_ORDER_DAY = "2026-12-17";
 
 export function beforeChristmasLastOrder(now: Date = new Date()): boolean {
   return now <= new Date(`${CHRISTMAS_LAST_ORDER_DAY}T23:59:59+02:00`);
